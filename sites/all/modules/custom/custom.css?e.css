@@ -1,0 +1,185 @@
+/**********************************************************************
+ General
+ **********************************************************************/
+
+.clearing { clear: both; }
+
+.node .taxonomy {
+  display: none;
+}
+
+.book-navigation .menu { display: none; }
+
+BLOCKQUOTE {
+  margin: 0 0 0 2em;
+  padding-bottom: 12px;
+}
+
+/**********************************************************************
+ Layout & page
+ **********************************************************************/
+
+#content {
+  width: 910px ! important;
+}
+
+.with-sidebar-left #content {
+  width: 680px ! important;
+}
+
+#menu {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  font-family: Helvetica, Arial, sans-serif;
+}
+#menu UL {
+  list-style: none;
+  margin: 6px;
+}
+#menu UL LI {
+  display: inline;
+  margin-left: .5em;
+  x-background: #536D88 ;
+}
+#menu A {
+  color: #ffba00;
+  opacity: 1;
+  margin: 3px;
+}
+
+.wedding #menu UL LI {
+  x-background-color: black;
+}
+.wedding #menu A {
+  color: white;
+}
+
+
+/**********************************************************************
+ Front page stuff
+ **********************************************************************/
+
+#baby-poll .node-title {
+  background-image: none;
+}
+
+.panel-custom {
+  margin-bottom: 2em !important;
+  border: 1px solid gray;
+  padding: 1em;
+}
+#content .panel-custom .title {
+  text-align: center;
+}
+#content .panel-custom P {
+  padding-bottom: 0;
+}
+.panel-custom P.morelink {
+  text-align: right;
+}
+
+.panel-col-first .node, 
+.panel-col-last .node {
+  text-align: center;
+}
+
+/**********************************************************************
+ Wedding stuff
+ **********************************************************************/
+
+/**********************************************************************
+ Wedding theme
+ **********************************************************************/
+
+#header {
+  background: url(wedding-banner-marinelli.jpg) #536d88 no-repeat 0px 0px !important;
+  position: relative;
+}
+.wedding #logo {
+  display: none;
+}
+.wedding #site-name {
+  x-text-align: center;
+  position: absolute;
+  bottom: 0;
+  right: 30px;
+  font-family: cursive;
+}
+
+.days-to-go {
+  float: right;
+  margin-left: 1em;
+  width: 320px;
+  border: 1px solid #bbbbbb;
+  text-align: center;
+  display: none;
+}
+#content .days-to-go P {
+  padding: 6px 0;
+}
+span.inline.right {
+  clear: right;
+  margin-left: 1em;
+}
+
+.view-wedding-people .view-item-wedding-people {
+  border-bottom: 1px solid #c0c0c0;
+  margin: 2em;
+}
+
+.view-wedding-people .view-content-wedding-people UL LI {
+  list-style-type: none;
+}
+
+.view-wedding-people .view-data-node-data-field-photo-field-photo-fid {
+  float: left;
+  margin-right: 1em;
+}
+
+.view-wedding-people .view-data-node-title {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.view-wedding-people .view-data-node-data-field-title-field-title-value {
+  font-style: italic;
+  margin-bottom: 1em;
+}
+
+#webform_client .form-item { margin: 0; }
+#webform-component-not_attending LABEL { display: none; }
+#webform-component-not_attending LABEL.option { display: block; }
+
+#webform-component-email,
+#webform-component-not_attending, 
+#webform-component-additional_comments
+{ margin-bottom: 1em; }
+
+#webform-component-number_of_attendees,
+#webform-component-iwe_are_staying_in_bar_harbor_through
+{ margin-left: 3em; }
+
+#node-519 .inline.left img {
+  margin-top: 40px;
+}
+#node-519 .inline.right {
+  margin-right: 2em;
+}
+
+/**********************************************************************
+ Footer
+ **********************************************************************/
+
+#footer {
+  margin: auto;
+  text-align: center;
+  color: #535353;
+}
+#footer P {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  line-height: 12px;
+}
